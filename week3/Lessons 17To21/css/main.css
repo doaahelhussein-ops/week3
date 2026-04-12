@@ -1,0 +1,75 @@
+/* h1{
+    font-size: 60px;
+    font-weight: bold;
+    
+     text-shadow:
+   2px 2px 0 orange,
+   4px 4px 0 #6467ff,
+   6px 6px 0 mediumorchid
+
+} */
+
+/* --------------------------التكليف التاني --------------- */
+
+
+/* p{
+    font-size: 30px ;
+    font-weight: bold;
+}
+
+.one{
+    text-transform: uppercase;
+}
+
+.two{
+    text-transform: capitalize;
+}
+
+.three{
+    text-transform: lowercase;
+} */
+
+
+/* -------------------------------------التكليف التالت -------------------------- */
+
+/* div{
+    background-color: #979595;
+    width: 400px;
+     
+} */
+
+/* div{
+    background-color: #979595;
+    
+} */
+
+/* div{
+    background-color: #979595;
+    width: 400px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+div:hover{
+    overflow: visible;
+} */
+/* -------------------------------------التكليف الرابع-------------------------- */
+
+a {
+
+    display: block;
+    width: fit-content;
+    margin: 0 auto;
+
+
+    text-align: center;
+    text-transform: capitalize;
+    font-weight: bold;
+    text-decoration: none;
+    background-color: rgb(0, 123, 91);
+    color: aliceblue;
+    padding: 15px;
+    border-bottom: 5px solid rgb(4, 72, 56);
+
+
+}
